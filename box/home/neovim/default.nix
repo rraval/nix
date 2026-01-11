@@ -45,6 +45,7 @@
       telescope-nvim
       trouble-nvim
       typescript-vim
+      vim-abolish
       vim-asterisk
       vim-eunuch
       vim-lastplace
